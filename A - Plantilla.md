@@ -1,5 +1,3 @@
-
-
 - **Alumno:** Alvaro Garcia
 - **Bloque:** B0 — Prerrequisitos
 - **Fase / ejercicio:** Fase 0.1
@@ -9,7 +7,6 @@
 ---
 
 ## 🎯 Qué se pedía
-
 
 
 ## ⌨️ Comandos y pasos importantes
@@ -22,20 +19,14 @@
 
 ## 🚩 Qué me ha fallado y cómo lo he resuelto
 
-(El mensaje de error LITERAL y qué hiciste. Si no falló nada, escribe "nada"
+(El mensaje de error LITERAL y qué hiciste. Si no falló nada, escribe "nada"  
 — pero piénsalo dos veces antes.)
 
 ## 🤔 Respuestas a las preguntas
 
-1.
-2.
-3.
-
 ## 🔗 Enlaces
 
-- **Vídeo de esta fase:** 
-- **Playlist:** 
+- **Vídeo de esta fase:**
+- **Playlist:**
 
 ## 💭 Dudas / a repasar
-
-- 
